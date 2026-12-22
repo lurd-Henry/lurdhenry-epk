@@ -123,10 +123,10 @@ const RELEASES = [
 ];
 
 const PHOTOS = [
-  "public/images/artist-1.JPG",
-  "public/images/artist-2.JPG",
-  "public/images/artist-3.JPG",
-  "public/images/artist-4.JPG",
+  "../public/images/artist-1.JPG",
+  "../public/images/artist-2.JPG",
+  "../public/images/artist-3.JPG",
+  "../public/images/artist-4.JPG",
 ];
 
 
