@@ -508,7 +508,7 @@ export default function App() {
 
             <div className="about-image">
               <ImagePlaceholder
-                src="public/images/artist-1.JPG"
+                src="../public/images/artist-1.JPG"
                 alt="Lurd Henry portrait"
               />
 
