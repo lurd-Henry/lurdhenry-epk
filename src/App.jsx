@@ -58,44 +58,67 @@ With a growing catalogue and an evolving creative vision, he represents a new ge
 const SHORT_BIO =
   "Lurd Henry is a Nigerian Afrobeats singer and songwriter exploring melody, emotion, rhythm and contemporary African sounds.";
 
+
 const TRACKS = [
   {
     id: 1,
-    title: "This Shit",
-    project: "KICK START",
+    title: "Come Closer",
+    project: "COME CLOSER",
+    type: "Single",
     year: "2026",
     genre: "Afrobeats",
-    cover: "/images/this-shit.jpg",
+    cover: "/images/come-closer.jpg",
     link: "#",
     featured: true,
   },
   {
     id: 2,
-    title: "Your Love",
+    title: "This Shit",
     project: "KICK START",
-    year: "2026",
+    type: "EP Track",
+    year: "2025",
     genre: "Afrobeats",
-    cover: "/images/your-love.jpg",
+    cover: "/images/kick-start.png",
     link: "#",
   },
   {
     id: 3,
+    title: "Your Love",
+    project: "KICK START",
+    type: "EP Track",
+    year: "2025",
+    genre: "Afrobeats",
+    cover: "/images/kick-start.png",
+    link: "#",
+  },
+  {
+    id: 4,
     title: "Body",
     project: "KICK START",
-    year: "2026",
+    type: "EP Track",
+    year: "2025",
     genre: "Afrobeats",
-    cover: "/images/kick-start.jpg",
+    cover: "/images/kick-start.png",
     link: "#",
   },
 ];
 
 const RELEASES = [
   {
+    title: "COME CLOSER",
+    type: "SINGLE",
+    tracks: "1 TRACK",
+    year: "MARCH 2026",
+    cover: "/images/come-closer.jpg",
+    link: "#",
+  },
+  {
     title: "KICK START",
     type: "EP",
     tracks: "7 TRACKS",
-    year: "2026",
-    cover: "/images/kick-start.jpg",
+    year: "DECEMBER 2025",
+    cover: "/images/kick-start.png",
+    link: "#",
   },
 ];
 
@@ -103,7 +126,9 @@ const PHOTOS = [
   "/images/artist-1.jpg",
   "/images/artist-2.jpg",
   "/images/artist-3.jpg",
+  "/images/artist-4.jpg",
 ];
+
 
 const NAV_LINKS = [
   ["Home", "home"],
