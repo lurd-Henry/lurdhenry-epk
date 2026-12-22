@@ -37,12 +37,12 @@ const ARTIST = {
   genre: "Afrobeats / Afrofusion",
   tagline: "A SOUND WITHOUT BOUNDARIES.",
   email: "management@lurdhenry.com",
-  instagram: "https://instagram.com/",
+  instagram: "https://instagram.com/iamlurdhenry",
   youtube: "https://youtube.com/",
   spotify: "https://open.spotify.com/",
-  audiomack: "https://audiomack.com/",
+  audiomack: "https://audiomack.com/lurdhenry",
   appleMusic: "https://music.apple.com/",
-  tiktok: "https://tiktok.com/",
+  tiktok: "https://tiktok.com/@heislurdhenry",
 };
 
 const BIO = `Lurd Henry is a Nigerian Afrobeats singer and songwriter whose musical journey is rooted in melody, emotion and creative exploration.
@@ -508,7 +508,7 @@ export default function App() {
 
             <div className="about-image">
               <ImagePlaceholder
-                src="/images/artist-1.jpg"
+                src="public/images/artist-1.JPG"
                 alt="Lurd Henry portrait"
               />
 
